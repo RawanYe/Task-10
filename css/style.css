@@ -1,0 +1,123 @@
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing:border-box
+}
+
+body {
+	font-family:Arial, Helvetica, sans-serif;
+}
+
+.big-container {
+	display: flex;
+	justify-content: end;
+	position: relative;
+}
+
+.cart-section {
+	width: 22%;
+	height: 100vh;
+	padding: 10px;
+	box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.151);
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+.cart-parent h2 {
+	text-align: center;
+	font-size: 2rem;
+	text-transform: capitalize;
+	/* background-color: darkorange; */
+	/* padding: 5px; */
+	/* border-radius: 50px; */
+	/* border-bottom: 2px solid darkorange; */
+}
+
+#content {
+	width: 100%;
+	height: 60vh;
+	border: 1px solid gray;
+	border-radius: 15px;
+	margin: 20px 0;
+	padding: 10px;
+}
+
+#totalPrice {
+	padding: 45px 0;
+	text-align: center;
+	display: none;
+}
+
+.show-price-btn {
+	padding: 15px 0;
+	width: 100%;
+	border: 0;
+	/* border: 2px solid darkorange; */
+	color: black;
+	font-size: 1.3rem;
+	text-transform: capitalize;
+	background-color: darkorange;
+	border-radius: 50px;
+	cursor: pointer;
+	transition: all 0.4s;
+	margin-top: 20px;
+	display: none;
+}
+
+.show-price-btn:hover {
+	background-color: rgb(236, 130, 1);
+	transform: scale(0.93);
+}
+
+.products-parent {
+	padding: 50px;
+}
+
+.items-container {
+	display: grid;
+	grid-template-columns: repeat( 4 , 1fr );
+	gap: 20px;
+}
+
+.items-container .item {
+	box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.123);
+	text-align: center;
+	padding: 10px;
+	border-radius: 15px;
+}
+
+.items-container .item h3  {
+		text-align: initial;
+		font-size: 1.3rem;
+		font-weight: 500;
+		padding-top: 15px;
+}
+
+.items-container .item span {
+	display: block;
+	text-align: initial;
+	padding: 15px 0;
+	font-size: 1.4rem;
+}
+
+.items-container .item img {
+	width: 150px;
+	height: 150px;
+}
+
+.items-container .item button {
+	width: 100%;
+	padding: 10px 0;
+	border: 0;
+	border-radius: 20px;
+	font-size: 1.05rem;
+	cursor: pointer;
+	transition: all 0.4s;
+	background-color: whitesmoke;
+}
+
+.items-container .item button:hover {
+	background-color: darkorange;
+}
